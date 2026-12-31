@@ -1,5 +1,5 @@
 {
   "permissions": {
-    "deny": ["Edit(/자료/**)", "Bash(git push *)"]
+    "deny": ["Bash(git push *)"]
   }
 }
